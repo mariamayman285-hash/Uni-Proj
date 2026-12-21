@@ -1,1 +1,1 @@
-# Uni-Proj
+# AI SKILLS UNI PROJECT
